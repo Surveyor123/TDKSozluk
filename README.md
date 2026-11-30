@@ -3,16 +3,20 @@
 * **Yazar:** Çağrı Doğan
 * **Uyumluluk:** NVDA 2022.1 ve sonrası
 
-** Eklenti İşlev ve Özellikleri:**
+**Eklenti İşlev ve Özellikleri:**
 
 * TDK, Dil Derneği ve Kubbealtı Lugatı'nda ayrı ayrı, ikili veya çoklu birleşik arama imkânı.
-* **Çoklu Arama ve Çoklu Arama 2: kaynaklarını ayarlardan özelleştirebileceğiniz iki yapılandırılabilir birleşik arama modu.** *(Güncellendi)*
-* **Çevrimdışı Eş/Zıt Anlamlı Sözlük — 42.000'den fazla kelime, internet bağlantısı gerekmez.** *(Yeni)*
-* **Çevrimdışı Kafiye Sözlüğü — 81.000'den fazla kelime; zengin, tam ve yarım kafiye gruplarıyla.** *(Yeni)*
-* Çevrimdışı Müzik Terimleri Sözlüğü (4700+ madde, madde adı ve tanım içi arama).
-* **Çevrimdışı Argo Sözlüğü — Hulki Aktunç'un Büyük Argo Sözlüğü'nden 5.200'den fazla madde, internet bağlantısı gerekmez.** *(Yeni)*
-* **TDK Özel Sözlükler — Bilim ve Sanat Terimleri, Derleme, Batı Kökenli Sözcükler ve 7 kaynak daha; hepsi tek aramada birleşir, ayarlardan özelleştirilebilir.** *(Güncellendi)*
-* TDK Kişi Adları Sözlüğü (ada göre ve anlama göre arama).
+* **Çoklu Arama ve Çoklu Arama 2: kaynaklarını ayarlardan özelleştirebileceğiniz iki yapılandırılabilir birleşik arama modu.**
+* **Çevrimdışı Eş/Zıt Anlamlı Sözlük — 42.000'den fazla kelime, internet bağlantısı gerekmez.**
+* **Çevrimdışı Kafiye Sözlüğü — 81.000'den fazla kelime; zengin, tam ve yarım kafiye gruplarıyla.**
+* Çevrimdışı Müzik Terimleri Sözlüğü (9.700+ madde, iki kaynaktan birleştirilmiş; madde adı ve tanım içi arama).
+* **Çevrimdışı Türkçe Sözlük — 92.000'den fazla madde; madde adı ve tanım içi arama. İnternet ya da sunucu yokken Birleşik, Çoklu ve tek kaynaklı Türkçe sözlük aramaları otomatik olarak buna düşer; kelime listeleme ve anagram da çevrimdışı çalışır.**
+* **Çevrimdışı İngilizce-İngilizce Sözlük — 176.000'den fazla madde. İngilizce kelime bilgisi çevrimiçi kaynaklar yanıt vermediğinde otomatik olarak buradan gelir.**
+* **Çevrimdışı İngilizce Eş/Zıt Anlamlılar Sözlüğü — 7.800'den fazla madde.**
+* **Çevrimdışı Osmanlıca-Türkçe Sözlük — 11.000'den fazla madde; hem Osmanlıcadan Türkçeye hem de Türkçe karşılıktan Osmanlıcaya arama.**
+* **Çevrimdışı Argo Sözlüğü — Hulki Aktunç'un Büyük Argo Sözlüğü'nden 5.200'den fazla madde, internet bağlantısı gerekmez.**
+* **TDK Özel Sözlükler — Bilim ve Sanat Terimleri, Derleme, Batı Kökenli Sözcükler ve 7 kaynak daha; hepsi tek aramada birleşir, ayarlardan özelleştirilebilir.**
+* TDK Kişi Adları Sözlüğü (ada göre arama).
 * Kelime listeleme (İle başlayan / İle biten) kaynak seçimiyle.
 * Anagram çözücü kaynak seçimiyle.
 * Sonuç pencerelerinden biçimli alıntı kopyalama (CF_HTML + düz metin).
@@ -22,7 +26,7 @@
 * İngilizceden İngilizceye sözlük, Metin Analizi, IP ve ISBN çözümleme; bulunan İngilizce kelimenin telaffuzunu çalma.
 * Vikisözlük ve Nişanyan Sözlük sonuçları NVDA penceresinde gösterilir; tarayıcı açılmaz.
 * Arama geçmişi (son 100 arama oturum boyunca bellekte tutulur).
-* Günün Kelimesi önbelleği (aynı gün içinde tekrar API çağrısı yapılmaz).
+* Günün İçeriği: Ayın Kelimesi, Gündemdeki Kelimeler, atasözü, Doğrusu ve daha fazlası; her çağrıda TDK'den güncel içerik çekilir.
 * Katman menüsünden etkileşimli tuş listesi.
 
 ---
@@ -53,7 +57,7 @@ Türk dil kurumları birbirini tamamlar, birbirinin alternatifi değildir:
 - **Vikisözlük** — Topluluk tarafından derlenen; argo, bölgesel ağız ve neolojizmleri resmi kurumlardan önce kapsayan açık kaynak.
 - **Nişanyan Sözlük** — Sevan Nişanyan'ın hazırladığı etimoloji sözlüğü; kelimenin köken dilini, ilk belgelendiği tarihi ve anlam değişiminin izini sürer.
 
-Katman menüsündeki `F` tuşuyla **Çoklu Arama**, `"` tuşuyla **Çoklu Arama 2** başlatılır; seçili kaynakların yanıtları tek bir pencerede üst üste gelir. Her iki aramanın hangi kaynakları sorguladığı ayarlar panelinden özelleştirilebilir. Kaynaklar paralel sorgulandığından toplam bekleme süresi en yavaş API kadardır.
+Katman menüsündeki `F` tuşuyla **Çoklu Arama**, `"` tuşuyla **Çoklu Arama 2** başlatılır; seçili kaynakların yanıtları tek bir pencerede üst üste gelir. Her iki aramanın hangi kaynakları sorguladığı ayarlar panelinden özelleştirilebilir; TDK özel sözlükleri (her biri ayrı ayrı) ve Kişi Adları Sözlüğü de listeye eklenebilir, ancak varsayılan olarak işaretli değildir. Kaynaklar paralel sorgulandığından toplam bekleme süresi en yavaş API kadardır.
 
 ### Az tuş, çok işlev
 
@@ -99,7 +103,7 @@ Bu kombinasyona bastığınızda "Sözlük Katmanı" etkinleşir. NVDA kısa bir
 
 ---
 
-### `"` — Çoklu Arama 2 *(Güncellendi)*
+### `"` — Çoklu Arama 2
 
 **Ne işe yarar:** Varsayılan olarak TDK + Dil Derneği + Kubbealtı Lugatı'nı paralel sorgular; sonuçları tek pencerede sunar. Hangi kaynakların sorgulanacağı **ayarlar panelinden** özelleştirilebilir.
 
@@ -132,7 +136,7 @@ Bu kombinasyona bastığınızda "Sözlük Katmanı" etkinleşir. NVDA kısa bir
 
 ---
 
-### `F` — Çoklu Arama *(Güncellendi)*
+### `F` — Çoklu Arama
 
 **Ne işe yarar:** Varsayılan olarak TDK, Dil Derneği, Vikisözlük, Nişanyan ve Kubbealtı'nı aynı anda paralel sorgular; sonuçları tek bir NVDA penceresinde üst üste gösterir. Hangi kaynakların dahil edileceği **ayarlar panelinden** özelleştirilebilir — listeye Eş/Zıt Anlamlılar, TDK Bilim Sözlüğü ve TDK Derleme Sözlüğü de eklenebilir.
 
@@ -170,7 +174,7 @@ Bu kombinasyona bastığınızda "Sözlük Katmanı" etkinleşir. NVDA kısa bir
 
 ---
 
-### `O` — TDK Özel Sözlükler *(Güncellendi — birleşik arama)*
+### `O` — TDK Özel Sözlükler
 
 **Ne işe yarar:** TDK'nın `ozel.sozluk.gov.tr` üzerinde yayınladığı özel sözlüklerin tamamını **tek bir aramada** birleştirerek sorgular. Varsayılan olarak dahil olan kaynaklar:
 
@@ -204,16 +208,6 @@ Bu kombinasyona bastığınızda "Sözlük Katmanı" etkinleşir. NVDA kısa bir
 
 ---
 
-### `Ç` — TDK Kişi Adları Sözlüğü (Anlama Göre Arama)
-
-**Ne işe yarar:** Aynı TDK Kişi Adları Sözlüğü'nü bu sefer **anlam içinde** arama yaparak sorgular. Girdiğiniz kavramı tanımında barındıran tüm adları listeler.
-
-**Ne zaman kullanılır:** Belirli bir anlam veya kavramı taşıyan isimler bulmak istediğinizde.
-
-**Örnek:** *Işık* yazıp `Ç` ile arattığınızda tanımında ışık, aydınlık veya parlaklık kavramı geçen tüm adlar listelenir: Aydın, Nûr, Ziya, Işıl ve diğerleri.
-
----
-
 ### `Q` – `T` — Arama Motorları *(tarayıcıda açılır)*
 
 | Tuş | Motor | En iyi kullanım |
@@ -244,7 +238,7 @@ Bu kombinasyona bastığınızda "Sözlük Katmanı" etkinleşir. NVDA kısa bir
 
 ### `M` — Müzik Terimleri Sözlüğü *(çevrimdışı)*
 
-**Ne işe yarar:** 4700'ü aşkın müzik terimini barındıran çevrimdışı sözlükte **madde adına göre** arama yapar. Birden fazla eşleşme varsa seçilebilir bir liste açılır.
+**Ne işe yarar:** 9.700'ü aşkın müzik terimini (Evin İlyasoğlu'nun sözlüğü ve ek bir Türk müziği terimleri sözlüğü birleştirilerek) barındıran çevrimdışı sözlükte **madde adına göre** arama yapar. Birden fazla eşleşme varsa seçilebilir bir liste açılır.
 
 ---
 
@@ -254,7 +248,7 @@ Bu kombinasyona bastığınızda "Sözlük Katmanı" etkinleşir. NVDA kısa bir
 
 ---
 
-### `J` — Argo Sözlüğü *(çevrimdışı)* *(Yeni)*
+### `J` — Argo Sözlüğü *(çevrimdışı)*
 
 **Ne işe yarar:** Hulki Aktunç'un *Türkçenin Büyük Argo Sözlüğü*'nden derlenen 5.200'den fazla maddeyi barındıran çevrimdışı sözlükte **madde adına göre** arama yapar. Birden fazla eşleşme varsa seçilebilir bir liste açılır.
 
@@ -264,7 +258,7 @@ Bu kombinasyona bastığınızda "Sözlük Katmanı" etkinleşir. NVDA kısa bir
 
 ---
 
-### `K` — Argo Sözlüğü (Tanım İçi Arama) *(çevrimdışı)* *(Yeni)*
+### `K` — Argo Sözlüğü (Tanım İçi Arama) *(çevrimdışı)*
 
 **Ne işe yarar:** Aynı argo sözlüğünde bu sefer **tanımların içinde** arama yapar. `S` tuşunun atasözleri sözlüğüne yaptığını, `N` tuşunun müzik sözlüğüne yaptığını `K` argo sözlüğüne yapar.
 
@@ -272,7 +266,7 @@ Bu kombinasyona bastığınızda "Sözlük Katmanı" etkinleşir. NVDA kısa bir
 
 ---
 
-### `Z` — Eş/Zıt Anlamlı Sözlük *(çevrimdışı)* *(Yeni)*
+### `Z` — Eş/Zıt Anlamlı Sözlük *(çevrimdışı)*
 
 **Ne işe yarar:** 42.000'den fazla kelimeyi kapsayan çevrimdışı eş/zıt anlamlı sözlükte arama yapar. Kaynak, Boğaziçi Üniversitesi bünyesinde derlenen ve akademisyenler tarafından elle doğrulanmış **KeNet Türkçe WordNet** veritabanıdır. İnternet bağlantısı gerekmez.
 
@@ -284,7 +278,53 @@ Bu kombinasyona bastığınızda "Sözlük Katmanı" etkinleşir. NVDA kısa bir
 
 ---
 
-### `Y` — Kafiye Sözlüğü *(çevrimdışı)* *(Yeni)*
+### `D` — Çevrimdışı Türkçe Sözlük (Madde Adı) *(çevrimdışı)*
+
+**Ne işe yarar:** 92.000'den fazla maddeyi barındıran çevrimdışı Türkçe sözlükte **madde adına göre** arama yapar. Tam eşleşme varsa anlamlar ve örnek cümleler doğrudan gösterilir; yoksa kelimeyle başlayan, o da yoksa kelimeyi içeren maddeler seçilebilir bir listede sunulur. Düzeltme işaretleri (â, î, û) aramada dikkate alınmaz: *kâr* ve *kar* aynı sonuçta, ayrı maddeler olarak görünür.
+
+**Ne zaman kullanılır:** İnternet olmadığında, sunucu yanıt vermediğinde ya da hızlı ve kesintisiz bir sonuç istediğinizde.
+
+**Otomatik yedek:** İnternet bağlantısı yokken `1`, `"`, `F` ve `6` tuşlarıyla yaptığınız aramalar, sunucuya ulaşılamadığında da `6` tuşu, otomatik olarak bu sözlüğe yönlendirilir. Kelime listeleme (`*` ve `-`) ile anagram çözücü de internet yoksa bu sözlüğün madde listesini kullanır.
+
+**Not:** Veri, çevrimiçi sözlüğün bir kopyasıdır ve her güncellemesini içermeyebilir.
+
+---
+
+### `B` — Çevrimdışı Türkçe Sözlük (Tanım İçi Arama) *(çevrimdışı)*
+
+**Ne işe yarar:** Aynı çevrimdışı Türkçe sözlükte **anlamların ve örnek cümlelerin içinde** arama yapar. Kavramı bilip kelimeyi hatırlamadığınızda kullanışlıdır.
+
+**Örnek:** *kuytu yer* yazıp arattığınızda tanımında bu ifade geçen *dulda*, *kepez* gibi maddeler listelenir.
+
+---
+
+### `U` — İngilizce-İngilizce Çevrimdışı Sözlük *(çevrimdışı)*
+
+**Ne işe yarar:** 176.000'den fazla maddelik çevrimdışı İngilizce sözlükte arama yapar. Her tanımın başında sözcük türü (*n.*, *v. t.*, *a.* gibi) okunur. *running* ya da *abandoned* gibi çekimli biçimlerde kök madde (*run*, *abandon*) otomatik denenir. Tam madde yoksa kelimeyle başlayan maddeler listelenir.
+
+**Otomatik yedek:** `.` tuşuyla İngilizce kelime bilgisi sorguladığınızda çevrimiçi kaynakların ikisi de yanıt vermezse sonuç bu sözlükten gelir; ardından bulunamazsa Tureng denenir. Çevrimdışı kaynakta telaffuz sesi yoktur.
+
+**Not:** Sözlük eski tarihli (19. yüzyıl sonu / 20. yüzyıl başı) bir İngilizce derlemesine dayanır; güncel kullanım ve yeni sözcükler bulunmayabilir.
+
+---
+
+### `V` — İngilizce Eş/Zıt Anlamlılar *(çevrimdışı)*
+
+**Ne işe yarar:** İngilizce kelimelerin eş anlamlılarını (*SYN*) ve zıt anlamlılarını (*ANT*) çevrimdışı olarak listeler. Bazı maddeler yalnızca başka bir maddeye yönlendirir (*See ADVANCE* gibi); bu durumda yönlendirilen madde ayrıca aranabilir.
+
+**Örnek:** *sorry* yazıp arattığınızda eş anlamlı olarak *grieved*, *pained*, *mortified* gibi sözcükler, zıt anlamlı olarak *glad*, *delighted* gibi sözcükler görürsünüz.
+
+---
+
+### `L` — Osmanlıca-Türkçe Sözlük *(çevrimdışı)*
+
+**Ne işe yarar:** 11.000'den fazla maddelik çevrimdışı Osmanlıca-Türkçe sözlükte arama yapar. Aranan sözcük madde adı olarak varsa karşılıkları numaralı liste olarak okunur. Madde adı bulunamazsa **Türkçe karşılıklarda** aranır (örneğin *kanat* yazınca *cenah* gibi Osmanlıca sözcükler çıkar); o da yoksa kelimeyle başlayan maddeler listelenir. Düzeltme işaretleri (â, î, û) yazılmasa da olur.
+
+**Ne zaman kullanılır:** Eski metinlerde, divan şiirinde ya da hat yazılarında karşılaştığınız bir sözcüğün anlamına bakarken.
+
+---
+
+### `Y` — Kafiye Sözlüğü *(çevrimdışı)*
 
 **Ne işe yarar:** 81.000'den fazla kelimeyi kapsayan çevrimdışı kafiye sözlüğünde arama yapar. Kaynak, **KeNet Türkçe WordNet** veritabanının kelime listesidir. Aranan kelimeyle sondan itibaren kaç harf ortaksa sonuçlar o kadar güçlü kafiye sayılır ve üç grupta listelenir: **Zengin Kafiye** (3 veya daha fazla ortak harf), **Tam Kafiye** (2 ortak harf) ve **Yarım Kafiye** (1 ortak harf). İnternet bağlantısı gerekmez; yanıt anlık gelir.
 
@@ -296,7 +336,7 @@ Bu kombinasyona bastığınızda "Sözlük Katmanı" etkinleşir. NVDA kısa bir
 
 ---
 
-### Kelime Avcısı (Liste Modu) *(Güncellendi)*
+### Kelime Avcısı (Liste Modu)
 
 Bulmaca çözerken, şiir yazarken ya da bir kalıba uyan kelimeleri ararken kullanabileceğiniz listeleme özelliği.
 
@@ -337,7 +377,7 @@ Katman komutundan sonra `.` (Nokta) tuşuna basın.
 
 ---
 
-### `P` — Telaffuz Çal *(Yeni)*
+### `P` — Telaffuz Çal
 
 **Ne işe yarar:** Nokta (`.`) ile Akıllı Tanıma üzerinden bulunan son İngilizce kelimenin ses kaydını çalar.
 
@@ -347,7 +387,7 @@ Katman komutundan sonra `.` (Nokta) tuşuna basın.
 
 ---
 
-### Anagram Çözücü *(Güncellendi)*
+### Anagram Çözücü
 
 Katman komutundan sonra `0` (Sıfır) tuşuna basın.
 
@@ -361,7 +401,8 @@ Elinizdeki harfleri girin (örn: *k r a a l*). Eklenti, bu harflerle yazılabile
 
 * **Elle erişim:** Katman komutundan sonra `G` tuşuna basın.
 * **Otomatik bildirim:** Ayarlar panelinden etkinleştirirseniz NVDA her açıldığında günün içeriği otomatik seslendirilir.
-* **Önbellek:** Aynı gün içinde `G`'ye birden fazla kez basıldığında içerik önbellekten anında gelir.
+* **İçerik:** Ayın Kelimesi, Gündemdeki Kelimeler, Bir Atasözü - Deyim, Yabancı Sözlere Karşılıklar, Doğrusu, Karıştırılan Kelimeler ve Dil Kuralı; TDK'nin o an yayımladıkları gösterilir.
+* **Güncellik:** Önbellek kullanılmaz; `G`'ye her basışınızda içerik TDK'den yeniden çekilir.
 
 ---
 
@@ -373,7 +414,7 @@ Elinizdeki harfleri girin (örn: *k r a a l*). Eklenti, bu harflerle yazılabile
 
 ---
 
-### Alıntı Olarak Kopyalama *(Yeni)*
+### Alıntı Olarak Kopyalama
 
 Bir sorgu yaptıktan sonra katman komutunu açın (`NVDA+Shift+,`) ve **`C`** tuşuna basın.
 
@@ -415,16 +456,20 @@ Tüm tuşları ve işlevlerini tek pencerede görmek için katman komutundan son
 | `K` | Argo Sözlüğü (tanım içi arama) |
 | `Z` | Eş/Zıt Anlamlı Sözlük (çevrimdışı) |
 | `Y` | Kafiye Sözlüğü (çevrimdışı) |
+| `D` | Çevrimdışı Türkçe Sözlük (madde adı) |
+| `B` | Çevrimdışı Türkçe Sözlük (tanım içi arama) |
+| `U` | İngilizce-İngilizce Çevrimdışı Sözlük |
+| `V` | İngilizce Eş/Zıt Anlamlılar (çevrimdışı) |
+| `L` | Osmanlıca-Türkçe Sözlük (çevrimdışı) |
 | `O` | TDK Özel Sözlükler (Bilim-Sanat, Derleme, Batı Kökenli ve 7 kaynak daha — ayarlardan seçili olanlar) |
 | `I` | Tureng (İngilizce ↔ Türkçe) |
 | `Ö` | TDK Kişi Adları Sözlüğü (ada göre) |
-| `Ç` | TDK Kişi Adları Sözlüğü (anlama göre) |
 | `*` | İle Başlayan Kelimeler (kaynak seçimli) |
 | `-` | İle Biten Kelimeler (kaynak seçimli) |
 | `0` | Anagram Çözücü (kaynak seçimli) |
 | `P` | Son Aranan İngilizce Kelimenin Telaffuzunu Çal |
 | `C` | Son Sonucu Alıntı Olarak Kopyala |
-| `G` | Günün Kelimesi (TDK) |
+| `G` | Günün İçeriği |
 | `H` | Arama Geçmişi |
 | `.` | Metin Analizi / Akıllı Bilgi |
 | `<` | Bu Tuş Listesi |
@@ -445,11 +490,11 @@ Tüm tuşları ve işlevlerini tek pencerede görmek için katman komutundan son
 | **Otomatik Kopyalama** | Bulunan sonucun otomatik olarak panoya kopyalanması. |
 | **Sesli Geri Bildirim** | Arama başladığında bip sesi. |
 | **Sonuç Bildirim Türü** | Sonucun pencerede mi gösterileceği yoksa yalnızca mı sesletileceği. |
-| **Başlangıç Bildirimi** | NVDA açılışında Günün Kelimesi'nin otomatik okunması. |
-| **Kafiye Sözlüğünde Yarım Kafiye Gösterimi** *(Yeni)* | Yarım kafiye sonuçlarının (1 ortak harf) gösterilip gösterilmeyeceğini belirler: Gösterme (varsayılan), Sınırlı Göster (İlk 100) veya Hepsini Göster. |
-| **Çoklu Arama Kaynakları** *(Güncellendi)* | Çoklu Arama'nın (`F` tuşu) hangi sözlükleri sorgulayacağını belirler. Ok tuşlarıyla gezilip Boşluk ile işaretlenebilen listeden TDK, Dil Derneği, Kubbealtı, Vikisözlük, Nişanyan, Eş/Zıt Anlamlılar, TDK Bilim Sözlüğü ve TDK Derleme Sözlüğü arasından seçim yapılır. Varsayılan: TDK + Dil Derneği + Vikisözlük + Nişanyan + Kubbealtı. |
-| **Çoklu Arama 2 Kaynakları** *(Güncellendi)* | Çoklu Arama 2'nin (`"` tuşu) hangi sözlükleri sorgulayacağını belirler. Aynı kaynak listesinden seçim yapılır. Varsayılan: TDK + Dil Derneği + Kubbealtı. |
-| **TDK Özel Sözlükleri** *(Yeni)* | `O` tuşunun hangi TDK özel sözlüklerini tek aramada birleştireceğini belirler. Bilim ve Sanat, Derleme, Batı Kökenli, Tarama, Köken Bilgisi, Karşılaştırmalı Türk Lehçeleri, TDK Lehçe Sözlükleri, TDK Tarihî Sözlükler, Yeni Derleme ve Eren Etimoloji arasından seçim yapılır. Varsayılan: hepsi etkin. |
+| **Başlangıç Bildirimi** | NVDA açılışında Günün İçeriği'nin otomatik okunması. |
+| **Kafiye Sözlüğünde Yarım Kafiye Gösterimi** | Yarım kafiye sonuçlarının (1 ortak harf) gösterilip gösterilmeyeceğini belirler: Gösterme (varsayılan), Sınırlı Göster (İlk 100) veya Hepsini Göster. |
+| **Çoklu Arama Kaynakları** | Çoklu Arama'nın (`F` tuşu) hangi sözlükleri sorgulayacağını belirler. Ok tuşlarıyla gezilip Boşluk ile işaretlenebilen listeden TDK, Dil Derneği, Kubbealtı, Vikisözlük, Nişanyan, Eş/Zıt Anlamlılar, Kişi Adları Sözlüğü ve TDK özel sözlüklerinin her biri (Bilim ve Sanat Terimleri, Derleme, Batı Kökenli Sözcükler, Tarama, Köken Bilgisi, Karşılaştırmalı Türk Lehçeleri, Lehçe Sözlükleri, Tarihî Sözlükler, Yeni Derleme, Eren Etimolojik Sözlük) arasından seçim yapılır. Varsayılan: TDK + Dil Derneği + Vikisözlük + Nişanyan + Kubbealtı; Kişi Adları ve özel sözlükler varsayılan olarak işaretli değildir. |
+| **Çoklu Arama 2 Kaynakları** | Çoklu Arama 2'nin (`"` tuşu) hangi sözlükleri sorgulayacağını belirler. Aynı kaynak listesinden (Kişi Adları ve TDK özel sözlükleri dahil) seçim yapılır. Varsayılan: TDK + Dil Derneği + Kubbealtı. |
+| **TDK Özel Sözlükleri** | `O` tuşunun hangi TDK özel sözlüklerini tek aramada birleştireceğini belirler. Bilim ve Sanat, Derleme, Batı Kökenli, Tarama, Köken Bilgisi, Karşılaştırmalı Türk Lehçeleri, TDK Lehçe Sözlükleri, TDK Tarihî Sözlükler, Yeni Derleme ve Eren Etimoloji arasından seçim yapılır. Varsayılan: hepsi etkin. |
 
 ---
 
